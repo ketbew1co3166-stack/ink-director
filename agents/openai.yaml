@@ -1,0 +1,4 @@
+interface:
+  display_name: "水墨动画导演"
+  short_description: "写可灵中文视频提示词，统筹神话打戏、叙事、环境运镜与首尾帧衔接"
+  default_prompt: "用 $ink-director 把我的故事写成一段能直接复制的中文水墨动画视频提示词，让镜头和环境跟着人物的动作变化。"
