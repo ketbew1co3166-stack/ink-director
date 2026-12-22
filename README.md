@@ -1,8 +1,8 @@
 # 水墨动画导演 · Ink Director
 
-创作者 **navace**　·　免费开源　·　v1.0.0
+创作者 **navace**　·　免费开源　·　v1.1.0
 
-[English](README.en.md)　·　[试读打戏](examples/tide.txt)　·　[试读叙事](examples/lantern-1.txt)　·　[MIT](LICENSE)
+[下载最新版 ZIP](https://github.com/ketbew1co3166-stack/ink-director/archive/refs/heads/main.zip)　·　[English](README.en.md)　·　[试读打戏](examples/tide.txt)　·　[试读叙事](examples/lantern-1.txt)　·　[MIT](LICENSE)
 
 **把「这一枪要有翻天覆海的劲」写成镜头能拍出来的中文提示词。**
 
@@ -66,6 +66,12 @@ git clone https://github.com/ketbew1co3166-stack/ink-director.git "$HOME/.agents
 一场戏也可以只围着一滴水展开。先让火灰落进干碗，等故事结束，回到同一只碗，让雨水把灰洇开。构图相同，观众看到的意义已经变了。
 
 [《过江灯》上篇](examples/lantern-1.txt) 和 [下篇](examples/lantern-2.txt) 是两段各 12 秒的完整示例。上篇结束在纸船尖的水滴将落未落之时，下篇从同一机位续上。若工具支持首尾帧，给两段使用同一张交接图，再把风向和声音接过去。
+
+## 让法术落到人物身上
+
+扇风从左往右扫，先扯直红穗，接着掀翻整片竹海。镜头贴地逆风抢回来，悟空两靴之间，一滴露水安稳地挂在叶尖。观众从这里看出定风丹起了作用。
+
+[元素、运镜与余波](references/effects.md) 用火、风、冰水、雷的例子讲受光、反应和收势。[衔接与修订](references/continuity.md) 加入了画外音、变声与接话的写法。
 
 ## 检查时间和字数
 

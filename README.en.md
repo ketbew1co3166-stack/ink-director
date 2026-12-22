@@ -1,8 +1,8 @@
 # Ink Director · 水墨动画导演
 
-Created by **navace** · Free and open source · v1.0.0
+Created by **navace** · Free and open source · v1.1.0
 
-[中文主页](README.md) · [Action example](examples/tide.txt) · [MIT](LICENSE)
+[Download the latest ZIP](https://github.com/ketbew1co3166-stack/ink-director/archive/refs/heads/main.zip) · [中文主页](README.md) · [Action example](examples/tide.txt) · [MIT](LICENSE)
 
 **A Codex skill that turns a story beat into a Chinese video prompt for hand-drawn ink animation.** Start with a scene, a keyframe or a draft. Ink Director writes a prompt you can paste into Kling or another video tool. The examples and default output are in Chinese.
 
@@ -31,6 +31,12 @@ The default is 45 seconds, 16:9 and hand-drawn ink animation. Specify any other 
 ## A story in two shots
 
 [Part one](examples/lantern-1.txt) leaves a drop hanging from the bow of a paper boat. [Part two](examples/lantern-2.txt) opens as it hits the lantern's reflection. Reuse the same boundary image if your tool supports it. Keep the wind and sound moving in the same direction.
+
+## Make the force visible
+
+A gust snaps a red tassel taut and rolls across a bamboo forest. At the Monkey King’s feet, a single dewdrop stays on its leaf. That small detail shows his spell worked.
+
+The [effects guide](references/effects.md) covers light, motion, scale and the aftermath of a strike. The [continuity guide](references/continuity.md) covers offscreen voices and speaker changes. Both guides are in Chinese.
 
 ## Optional timeline check
 
